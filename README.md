@@ -26,7 +26,7 @@
 
 ## 👨‍🔬 About Me
 
-I am a **PhD in Cybersecurity** and **Associate Professor** at the **National Aerospace University "Kharkiv Aviation Institute" (KhAI)**, Department of Cybersecurity and Intelligent Information Technologies (503).
+I am a **PhD in Cybersecurity** and **Associate Professor** at the **National Aerospace University "Kharkiv Aviation Institute" (KhAI)**, Department of Cybersecurity and Intelligent Information Technologies (503). In 2026, I was officially awarded the **Academic Title of Associate Professor**.
 
 My research focuses on the **cybersecurity of smart systems**, **Internet of Drones (IoD)**, **UAV fleet security**, and **IoT / Edge Computing**. I combine academic research with hands-on engineering, teaching courses on IoT programming, databases, and blockchain technologies.
 
@@ -150,6 +150,7 @@ Provided technical support for the department's hardware and equipment, combinin
 
 - 🥇 **Prize of the President of Ukraine for Young Scientists (2025)** — for the work *"Ensuring Cybersecurity of Computer Systems and Networks of Critical Infrastructure Facilities"* (Decree of the President of Ukraine No. 863/2025)
 - 🎓 **Scholarship of the Cabinet of Ministers of Ukraine for Young Scientists** *(2024 – 2026)*
+- 🎓 **Academic Title of Associate Professor (2026)** — officially awarded in recognition of academic and scientific achievements.
 - 🥈 **Diploma of the 2nd Degree** — *"Young Innovator"* Contest, Best Innovative Proposal (2024)
 - 🥉 **Diploma of the 3rd Degree** — University Programming Cup among teachers, UCUP-2025
 - 📜 **Utility Model Patent** — *"Digital Control System for an Unmanned Aerial Vehicle"* (application u 2025 05410)
@@ -233,8 +234,8 @@ Author of academic programs and methodological materials for the courses above. 
 ## 🎨 Community & Volunteering
 
 - **Organizer Assistant** — The Global Game Jam, KhAI *(2018 – 2020)*
-- **Mentor** — PeriSC Conference (Perspective Network and Computer Technologies), KhAI
-- **Website Developer & Administrator** — SCIFIC conference website ([scific-conference.github.io](https://scific-conference.github.io/SCIFIC-conference/en/index.html))
+- **Mentor** — PeriSC Conference (Perspective Network and Computer Technologies), KhAI *(2018 – 2025)*
+- **Website Developer & Administrator** — SCIFIC conference website ([scific-conference.github.io](https://scific-conference.github.io/SCIFIC-conference/en/index.html)) *(2021 – now)*
 
 ---
 
